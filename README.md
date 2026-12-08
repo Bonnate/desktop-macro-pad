@@ -1,3 +1,5 @@
+> **Desktop Macro Pad**: an on-screen macro pad for Windows (Tauri, React, TypeScript) to launch apps, open URLs and run PowerShell.
+
 # Desktop Macro Pad
 
 Windows용 데스크톱 매크로 패드 앱입니다.  
